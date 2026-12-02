@@ -1,6 +1,6 @@
 # RU-services CIDR list
-# generated_at=2026-12-01T18:00:30Z
-# total=11902
+# generated_at=2026-12-02T00:00:34Z
+# total=11904
 # do NOT edit manually — overwritten on next scheduler run
 
 /ip firewall address-list
@@ -4794,7 +4794,7 @@ add list=RU-SERVICES address=93.120.128.0/17 comment="ru-services-lists auto-upd
 add list=RU-SERVICES address=93.123.128.0/17 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=93.124.0.0/17 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=93.153.128.0/17 comment="ru-services-lists auto-update"
-add list=RU-SERVICES address=93.157.8.0/22 comment="ru-services-lists auto-update"
+add list=RU-SERVICES address=93.157.8.0/21 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=93.157.16.0/21 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=93.157.40.0/21 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=93.157.56.0/23 comment="ru-services-lists auto-update"
@@ -7501,6 +7501,7 @@ add list=RU-SERVICES address=185.0.12.0/22 comment="ru-services-lists auto-updat
 add list=RU-SERVICES address=185.0.44.0/22 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=185.1.0.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=185.1.13.0/24 comment="ru-services-lists auto-update"
+add list=RU-SERVICES address=185.1.16.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=185.1.19.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=185.1.23.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=185.1.41.0/24 comment="ru-services-lists auto-update"
@@ -10064,6 +10065,7 @@ add list=RU-SERVICES address=193.254.3.0/24 comment="ru-services-lists auto-upda
 add list=RU-SERVICES address=193.254.16.0/23 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=193.254.208.0/23 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=193.254.224.0/22 comment="ru-services-lists auto-update"
+add list=RU-SERVICES address=193.254.232.0/23 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=193.254.248.0/23 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=194.0.68.0/22 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=194.0.112.0/22 comment="ru-services-lists auto-update"
