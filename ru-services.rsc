@@ -1,6 +1,6 @@
 # RU-services CIDR list
-# generated_at=2026-12-03T18:00:34Z
-# total=11905
+# generated_at=2026-12-04T00:00:38Z
+# total=11906
 # do NOT edit manually — overwritten on next scheduler run
 
 /ip firewall address-list
@@ -5786,6 +5786,7 @@ add list=RU-SERVICES address=109.69.16.0/20 comment="ru-services-lists auto-upda
 add list=RU-SERVICES address=109.69.60.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=109.69.62.0/23 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=109.69.72.0/21 comment="ru-services-lists auto-update"
+add list=RU-SERVICES address=109.69.176.0/21 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=109.70.24.0/21 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=109.70.75.0/24 comment="ru-services-lists auto-update"
 add list=RU-SERVICES address=109.70.184.0/21 comment="ru-services-lists auto-update"
