@@ -1,6 +1,6 @@
 # RU-services routes for ru-bypass table → gre5
-# generated_at=2026-12-18T18:00:50Z
-# total=11941
+# generated_at=2026-12-19T00:00:49Z
+# total=11942
 # do NOT edit manually — overwritten on next scheduler run
 
 /ip route
@@ -6737,6 +6737,7 @@ add dst-address=159.194.196.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.194.200.0/21 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.194.208.0/20 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.194.224.0/19 gateway=gre5 routing-table=ru-bypass
+add dst-address=159.200.0.0/18 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.200.80.0/20 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.200.128.0/18 gateway=gre5 routing-table=ru-bypass
 add dst-address=159.200.200.0/23 gateway=gre5 routing-table=ru-bypass
