@@ -1,5 +1,5 @@
 # RU-services CIDR list
-# generated_at=2026-12-19T18:00:47Z
+# generated_at=2026-12-20T00:00:51Z
 # total=11942
 # do NOT edit manually — overwritten on next scheduler run
 
