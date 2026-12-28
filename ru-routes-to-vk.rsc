@@ -1,6 +1,6 @@
 # RU-services routes for ru-bypass table → gre5
-# generated_at=2026-12-28T06:01:00Z
-# total=11939
+# generated_at=2026-12-28T12:00:59Z
+# total=11906
 # do NOT edit manually — overwritten on next scheduler run
 
 /ip route
@@ -130,7 +130,6 @@ add dst-address=5.56.136.0/21 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.57.212.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.57.216.0/21 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.57.232.0/21 gateway=gre5 routing-table=ru-bypass
-add dst-address=5.59.2.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.59.4.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.59.24.0/21 gateway=gre5 routing-table=ru-bypass
 add dst-address=5.59.32.0/23 gateway=gre5 routing-table=ru-bypass
@@ -881,6 +880,7 @@ add dst-address=45.15.238.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.15.252.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.39.104.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.39.187.0/24 gateway=gre5 routing-table=ru-bypass
+add dst-address=45.61.47.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.66.12.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.66.97.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.66.116.0/22 gateway=gre5 routing-table=ru-bypass
@@ -1352,24 +1352,6 @@ add dst-address=45.196.140.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.196.143.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.196.152.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.196.198.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.1.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.6.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.34.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.45.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.47.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.49.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.50.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.52.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.56.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.60.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.62.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.96.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.104.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.108.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.114.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.116.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.125.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=45.201.126.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.202.119.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.202.125.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=45.202.127.0/24 gateway=gre5 routing-table=ru-bypass
@@ -1499,7 +1481,6 @@ add dst-address=46.36.222.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.37.128.0/19 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.38.0.0/18 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.38.96.0/19 gateway=gre5 routing-table=ru-bypass
-add dst-address=46.38.128.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.38.130.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.39.0.0/18 gateway=gre5 routing-table=ru-bypass
 add dst-address=46.39.224.0/19 gateway=gre5 routing-table=ru-bypass
@@ -2648,7 +2629,6 @@ add dst-address=84.21.224.0/19 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.22.128.0/19 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.22.192.0/19 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.23.32.0/19 gateway=gre5 routing-table=ru-bypass
-add dst-address=84.38.0.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.38.2.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.38.6.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=84.38.176.0/20 gateway=gre5 routing-table=ru-bypass
@@ -5755,6 +5735,7 @@ add dst-address=104.30.172.163/32 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.30.176.84/32 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.30.180.47/32 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.30.180.51/32 gateway=gre5 routing-table=ru-bypass
+add dst-address=104.30.184.206/32 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.128.128.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.128.130.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=104.128.132.0/22 gateway=gre5 routing-table=ru-bypass
@@ -6360,6 +6341,7 @@ add dst-address=141.133.136.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=141.133.176.0/20 gateway=gre5 routing-table=ru-bypass
 add dst-address=141.133.192.0/18 gateway=gre5 routing-table=ru-bypass
 add dst-address=141.136.112.0/21 gateway=gre5 routing-table=ru-bypass
+add dst-address=142.111.162.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=142.111.174.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=143.14.190.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=143.20.76.0/24 gateway=gre5 routing-table=ru-bypass
@@ -6602,24 +6584,11 @@ add dst-address=154.14.171.112/28 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.14.171.208/29 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.14.195.80/29 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.14.239.52/30 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.2.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.6.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.8.0/21 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.96.0/20 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.112.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.116.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.120.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.122.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.86.124.0/22 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.90.70.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.90.133.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.90.188.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.90.190.0/23 gateway=gre5 routing-table=ru-bypass
+add dst-address=154.90.71.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.93.33.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.18.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.20.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.24.0/23 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.200.27.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.28.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.31.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.32.0/22 gateway=gre5 routing-table=ru-bypass
@@ -6637,7 +6606,6 @@ add dst-address=154.200.100.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.108.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.111.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.155.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=154.200.211.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.212.0/22 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.216.0/21 gateway=gre5 routing-table=ru-bypass
 add dst-address=154.200.224.0/23 gateway=gre5 routing-table=ru-bypass
@@ -7531,7 +7499,6 @@ add dst-address=179.252.220.0/23 gateway=gre5 routing-table=ru-bypass
 add dst-address=179.253.111.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=179.253.146.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=179.253.173.0/24 gateway=gre5 routing-table=ru-bypass
-add dst-address=179.253.190.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=179.254.106.0/24 gateway=gre5 routing-table=ru-bypass
 add dst-address=181.202.0.0/16 gateway=gre5 routing-table=ru-bypass
 add dst-address=182.112.224.0/23 gateway=gre5 routing-table=ru-bypass
