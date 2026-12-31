@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T06:01:06Z",
-  "total_prefixes": 11906,
+  "generated_at": "2026-12-31T12:01:05Z",
+  "total_prefixes": 11899,
   "sources_used": {
-    "p3terx": 13450,
+    "p3terx": 13449,
     "ripe": 11554,
     "pvd-dog": 1029
   },
